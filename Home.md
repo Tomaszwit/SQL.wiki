@@ -1,6 +1,7 @@
 Projekt bazy danych, który umożliwia zapisywanie tranzakcji odbywajacych sie na warszawskiej gieldzie papierow wartosciowych. Projekt został opracowany w dwóch technologiach:
 * **Oracle PL/SQL**
 * **Microsoft T-SQL**
+
 W każdej technologii zostały zawarte instrukcje DDL, DML, procedury, wyzwalacze.
 
 Zdjęcie schematu klas
