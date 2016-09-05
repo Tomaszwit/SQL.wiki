@@ -2,7 +2,7 @@ Projekt bazy danych, który umożliwia zapisywanie tranzakcji odbywajacych sie n
 * **Oracle PL/SQL**
 * **Microsoft T-SQL**
 
-W każdej technologii zostały zawarte instrukcje DDL, DML, procedury, wyzwalacze.
+W każdej technologii zostały zawarte instrukcje DDL, DML, a także procedury i wyzwalacze.
 
 Zdjęcie schematu klas
 ![pic of application](http://www.b-white.pl/images/gpw.png)
